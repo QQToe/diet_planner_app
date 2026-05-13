@@ -1,0 +1,17 @@
+name: diet_planner_app
+description: 一款 Flutter 开发的饮食规划健康APP
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  fl_chart: ^0.65.0
+
+flutter:
+  uses-material-design: true
